@@ -1,0 +1,53 @@
+# python
+__pycahe__/
+*py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+#가상환경
+.vnev/
+venv/
+.env
+env/
+ENV/
+
+#vkdlcka
+.idea/
+.vscode
+*.iml
+
+#운영체제 임시 파일
+.DS_store
+Thumbs.db
+
+# 임시 실행 결과 파일들 : 로그
+*.log
+*.tmp
+*.bak
+
+# jupyter 관련 파일
+.ipynb_checkpoints/
+
+# 실습중 자동 생성될 수 있는 데이터 파일
+# 팀원간 필요시 개별적으로 주고 받기함 (sns, discord 등)
+*.csv
+#*.txt
+*.xlsx
+
+# 학습된 모델 / 벡터 파일
+# 대용량 파일은 GitHub에 올리지 않음
+*.model
+*.kv
+*.vec
+*.bin
+*.gz
+eng_w2v
+*.npy
+*.npz
+
+# matplotlib 등 실행 결과 이미지
+*.png
+*.jpg
+*.jpeg
+*.svg
